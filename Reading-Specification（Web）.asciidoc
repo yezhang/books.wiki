@@ -1,0 +1,10 @@
+== 概述
+本文记录与 HTML、CSS、JavaScript 有关的规范阅读进度。
+
+== 计划阅读顺序
+* https://www.w3.org/TR/html51/introduction.html#introduction[HTML 5.1]
+* https://tc39.github.io/ecma262/[ECMAScript® 2018 Language Specification]
+
+
+== 参考文献
+TC 39,https://github.com/tc39
