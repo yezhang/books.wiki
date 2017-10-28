@@ -4,6 +4,7 @@
 == 计划阅读顺序
 * https://www.w3.org/TR/html51/introduction.html#introduction[HTML 5.1]
 * https://tc39.github.io/ecma262/[ECMAScript® 2018 Language Specification]
+* https://www.w3.org/Style/CSS/Overview.en.html[CSS]
 
 
 == 参考文献
