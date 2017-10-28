@@ -8,4 +8,4 @@
 
 
 == 参考文献
-TC 39,https://github.com/tc39
+TC 39, https://github.com/tc39[https://github.com/tc39]
